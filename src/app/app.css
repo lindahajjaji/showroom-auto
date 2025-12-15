@@ -1,0 +1,15 @@
+.container{
+    padding-top: 20px;
+}
+
+.row{justify-content: center;}
+img{
+    width: 600px;
+}
+
+p{
+    text-align: justify;
+    color:violet;
+}
+
+

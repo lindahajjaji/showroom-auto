@@ -1,0 +1,31 @@
+.header{
+    padding:50px;   
+}
+input {
+    color:violet;
+    border:violet 2px Solid;
+    }
+
+.auto-container{
+    display:flex;
+    justify-content: center;
+    justify-items: center;
+    flex-wrap: wrap;
+}
+
+.card{
+    margin: 20px;
+    box-shadow: 2px 2px 10px violet;
+}
+
+.card-body-even{
+    background-color: violet;
+    color: azure;
+}
+
+.card-body-odd{
+    background-color: azure;
+    color: violet;
+}
+
+
